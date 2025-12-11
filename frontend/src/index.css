@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: all;
+}
+
+@theme {
+  /* Ultramarine Color Palette */
+  --color-ultramarine-50: #f0f3ff;
+  --color-ultramarine-100: #e4e9ff;
+  --color-ultramarine-200: #ccd5ff;
+  --color-ultramarine-300: #a4b2ff;
+  --color-ultramarine-400: #707eff;
+  --color-ultramarine-500: #373fff;
+  --color-ultramarine-600: #130fff;
+  --color-ultramarine-700: #0000ff;
+  --color-ultramarine-800: #0002da;
+  --color-ultramarine-900: #0000a0;
+  --color-ultramarine-950: #00087a;
+
+  /* Map to Tailwind's semantic colors */
+  --color-primary: var(--color-ultramarine-600);
+  --color-primary-foreground: #ffffff;
+  --color-secondary: var(--color-ultramarine-100);
+  --color-secondary-foreground: var(--color-ultramarine-900);
+  --color-accent: var(--color-ultramarine-500);
+  --color-accent-foreground: #ffffff;
+  --color-ring: var(--color-ultramarine-500);
+  --color-border: var(--color-ultramarine-200);
+}
+
+/* For DaisyUI compatibility */
+:root {
+  --p: 242 100% 50%; /* Primary color in HSL */
+  --pc: 0 0% 100%;   /* Primary content color */
+  
+  --s: 242 100% 91%; /* Secondary color */
+  --sc: 242 100% 31%; /* Secondary content */
+  
+  --a: 242 100% 62%; /* Accent color */
+  --ac: 0 0% 100%;   /* Accent content */
+  
+  /* Ultramarine shades for reference */
+  --ultramarine-50: #f0f3ff;
+  --ultramarine-100: #e4e9ff;
+  --ultramarine-200: #ccd5ff;
+  --ultramarine-300: #a4b2ff;
+  --ultramarine-400: #707eff;
+  --ultramarine-500: #373fff;
+  --ultramarine-600: #130fff;
+  --ultramarine-700: #0000ff;
+  --ultramarine-800: #0002da;
+  --ultramarine-900: #0000a0;
+  --ultramarine-950: #00087a;
+}
+
+.dark {
+  --p: 242 100% 60%; /* Brighter primary in dark mode */
+  --pc: 0 0% 100%;
+  
+  --s: 242 100% 20%; /* Darker secondary in dark mode */
+  --sc: 242 100% 90%;
+  
+  --a: 242 100% 70%; /* Brighter accent in dark mode */
+  --ac: 0 0% 100%;
+}
+
+/* Add cursor pointer to buttons by default */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
